@@ -110,3 +110,28 @@
     backdrop-filter: blur(16px);
   }
 }
+
+/* Option A — Executive Navy & Gold (wallet / digital profile scope only) */
+[data-wallet-theme="option-a"] {
+  --wallet-navy: #0a1628;
+  --wallet-navy-mid: #12233a;
+  --wallet-gold: #c4a35a;
+  --wallet-gold-soft: #d4b978;
+  --wallet-ink: #ffffff;
+  --wallet-ink-muted: #c8d0dc;
+  --wallet-hairline: rgba(196, 163, 90, 0.35);
+  color-scheme: dark;
+}
+
+[data-wallet-theme="option-a"] ::selection {
+  background: color-mix(in oklab, var(--wallet-gold) 40%, transparent);
+  color: var(--wallet-ink);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-wallet-theme="option-a"] * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

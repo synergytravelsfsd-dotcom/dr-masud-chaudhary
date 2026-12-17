@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Instrument_Serif, Manrope } from "next/font/google";
+import { ChromeGate } from "@/components/layout/chrome-gate";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { SiteHeader } from "@/components/layout/site-header";
 import { ThemeProvider } from "@/components/providers/theme-provider";
@@ -38,9 +39,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         />
         <ThemeProvider>
           <div className="flex min-h-dvh flex-col">
-            <SiteHeader />
+            <ChromeGate>
+              <SiteHeader />
+            </ChromeGate>
             <main className="flex-1">{children}</main>
-            <SiteFooter />
+            <ChromeGate>
+              <SiteFooter />
+            </ChromeGate>
           </div>
         </ThemeProvider>
       </body>
