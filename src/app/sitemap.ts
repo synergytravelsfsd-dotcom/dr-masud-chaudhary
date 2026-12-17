@@ -19,6 +19,7 @@ const staticRoutes = [
   "/events",
   "/ivp",
   "/pvpa",
+  "/masud-chaudhary",
   "/companies",
   "/partners",
   "/case-studies",
